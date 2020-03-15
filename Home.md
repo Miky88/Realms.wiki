@@ -1,1 +1,1 @@
-Welcome to the Realms wiki!
+Premi [QUI](https://github.com/Miky88/Realms/wiki/Introduzione) per iniziare
