@@ -1,2 +1,2 @@
 # OvC Realms
-Il realms è una modalità mmoRPG basata sul completamento di quest e sullo skillaggio di abilità. L'obbiettivo è raggiungere il massimo rank e sconfiggere i vari boss spawnabili o trovabili. In questa guida vedremo in dettaglio come giocare e le caratteristiche avanzate del gioco.
+Il Realms è una modalità mmoRPG completa di razze e classi, quest da completare, boss da sconfiggere, rank e città. L'obbiettivo principale è raggiungere il rank più alto ed edificare una città al massimo livello di sviluppo, nonchè sconfiggere i vari boss spawnabili o trovabili.
