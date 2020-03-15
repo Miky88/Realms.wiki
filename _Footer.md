@@ -1,1 +1,1 @@
-Wiki scritta da Buckuris e Miky88
+A cura di Order vs Chaos
