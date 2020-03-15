@@ -31,4 +31,5 @@ Ogni classe ha una probabilità di catturare diversi tipi di mob lanciandogli co
 * Builder
 * Ranger
 * Sorcerer
+
 Le caratteristiche complete delle classi sono elencate nei cartelli allo spawn
