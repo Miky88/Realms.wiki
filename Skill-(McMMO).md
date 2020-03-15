@@ -20,7 +20,7 @@ Le skill sono delle capacità che crescono di livello utilizzando determinati at
 Il livello di potere è la somma del livello di tutte le skil
 
 ## Comandi utili delle skill
-* /<nomeskill> - Mostra informazioni ed il livello di quella skill (es: /swords)
+* /\<nomeskill\> - Mostra informazioni ed il livello di quella skill (es: /swords)
 * /mcability - Attiva/Disattiva l'abilità speciale
 * /mcstats - Controlla le tue statistiche
 * /mcsb - Mostra i comandi per la Scoreboard di McMMO
