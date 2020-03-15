@@ -1,2 +1,2 @@
 ## Introduzione alle Save Rods
-Le Save Rods sono dei "keep inventory" acquistabili che si possono ottenere pagando 1500$ ad un NPC nascosto allo spawn. Quando muori ed hai una Save Rod nell'inventario gli oggetti nell'inventario non andranno persi.
+Le Save Rods sono dei "keep inventory" acquistabili che si possono ottenere pagando 5000$ ad un NPC nascosto allo spawn. Quando muori ed hai una Save Rod nell'inventario gli oggetti nell'inventario non andranno persi.
