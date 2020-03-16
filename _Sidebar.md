@@ -7,3 +7,6 @@
 7. [Boss ed Obscurer](https://github.com/Miky88/Realms/wiki/Boss-ed-Obscurer)
 8. [Save Rods](https://github.com/Miky88/Realms/wiki/Save-Rods)
 9. [Alveari](https://github.com/Miky88/Realms/wiki/Alveari)
+10. [Shop](https://github.com/Miky88/Realms/wiki/Shop)
+11. [Time In A Bottle](https://github.com/Miky88/Realms/wiki/Time-In-A-Bottle)
+12. [Portable Beacons](https://github.com/Miky88/Realms/wiki/Portable-Beacons)
