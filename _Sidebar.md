@@ -6,3 +6,4 @@
 6. [Rank](https://github.com/Miky88/Realms/wiki/Rank)
 7. [Boss ed Obscurer](https://github.com/Miky88/Realms/wiki/Boss-ed-Obscurer)
 8. [Save Rods](https://github.com/Miky88/Realms/wiki/Save-Rods)
+9. [Alveari](https://github.com/Miky88/Realms/wiki/Alveari)
