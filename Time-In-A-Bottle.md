@@ -8,7 +8,7 @@ Viene craftato con 3 lingotti d'oro, 2 diamanti, 2 lapislazzuli, un'ampolla vuot
 ## Lista dei processi avvelocizzabili
 - Furnaces (Fornaci)
 - Smokers (Affumicatori)
-- Blast Furnaces ()
+- Blast Furnaces (Forni fuosori)
 - Wheat (Grano)
 - Carrots (Carote)
 - Potatoes (Patate)
