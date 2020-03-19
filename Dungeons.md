@@ -1,0 +1,2 @@
+## Introduzione ai Dungeons
+I dungeons sono luoghi comuni che si possono trovare in giro per il mondo, essi sono esplorabili e grieffabili. I dungeon sono caratterizzati da una struttura esterna ed un enorme sotteraneo contanto di mob spawner e bauli. Il contenuto delle chest all'interno di un dungeon è generato automaticamente.
