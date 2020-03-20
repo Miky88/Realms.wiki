@@ -9,7 +9,7 @@ Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle qu
   </tr>
   <tr>
     <td class="tg-c3ow">Umano (human)</td>
-    <td class="tg-c3ow">- Resistenza ai danni: +1<br>- Prende danno dall'oscurità<br></td>
+    <td class="tg-c3ow">* Resistenza ai danni: +1<br>* Prende danno dall'oscurità<br></td>
     <td class="tg-c3ow">* Giorno: Forza II* Notte: Sfortuna III<br></td>
   </tr>
   <tr>
