@@ -1,5 +1,5 @@
 ## Introduzione alle razze
-Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle quali possiede caratteristiche diverse. Le razze hanno resistenze diverse, effetti diversi e possono prendere danno da acqua o lava in modo differenti dal normale gioco Vanilla.
+Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle quali possiede caratteristiche diverse. Le razze hanno resistenze diverse, effetti diversi e possono prendere danno da acqua o lava in modo più o meno consistente.
 ## Elenco delle razze
 * Umano (human)
 * Orco (orc)
