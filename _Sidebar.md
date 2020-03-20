@@ -5,7 +5,7 @@
 5. [Skill](https://github.com/Miky88/Realms/wiki/Skill-(McMMO))
 6. [Rank](https://github.com/Miky88/Realms/wiki/Rank)
 7. [Dungeon](https://github.com/Miky88/Realms/wiki/Dungeons)
-8. [Backpack BETA](https://github.com/Miky88/Realms/wiki/Backpack)
+8. [Backpack](https://github.com/Miky88/Realms/wiki/Backpack)
 9. [Boss ed Obscurer](https://github.com/Miky88/Realms/wiki/Boss-ed-Obscurer)
 10. [Save Rods](https://github.com/Miky88/Realms/wiki/Save-Rods)
 11. [Alveari](https://github.com/Miky88/Realms/wiki/Alveari)
