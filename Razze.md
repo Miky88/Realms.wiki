@@ -38,6 +38,7 @@ Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle qu
     <td class="tg-c3ow">Giorno: Velocità III<br>Notte: Visione Notturna,<br>Invisibiltà<br></td>
   </tr>
 </table>
+
 ## Scegliere la propria razza
 Per scegliere o cambiare la propria razza occorre inanzitutto munirsi di un RaceToken, pagando 500$ all'NPC Races, situato allo spawn. Una volta preso il token, consegnarlo all'NPC RaceSelector, che vi aprirà una GUI in cui sceglierete effettivamente la vostra razza.
 
