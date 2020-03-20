@@ -35,7 +35,7 @@ Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle qu
   <tr>
     <td class="tg-c3ow">Highlander (highlander)</td>
     <td class="tg-c3ow">* Salto amplificato: +2<br>* Caduta lenta: +1<br>* Rigenerazione +2<br>* Prende consistente danno dalla lava<br></td>
-    <td class="tg-c3ow">Giorno: Velocità III<br>Notte: Visione Notturna,<br>Invisibiltà<br></td>
+    <td class="tg-c3ow">* Giorno: Velocità III<br>* Notte: Visione Notturna,<br>Invisibiltà<br></td>
   </tr>
 </table>
 
