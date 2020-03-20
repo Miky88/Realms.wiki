@@ -3,14 +3,14 @@ Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle qu
 ## Elenco delle razze
 <table class="tg">
   <tr>
-    <th class="tg-c3ow"><br>Razza</th>
-    <th class="tg-c3ow">Attributi<br></th>
+    <th class="tg-c3ow">Razza</th>
+    <th class="tg-c3ow">Attributi</th>
     <th class="tg-c3ow">Effetti</th>
   </tr>
   <tr>
     <td class="tg-c3ow">Umano (human)</td>
-    <td class="tg-c3ow"><br>- Resistenza ai danni: +1<br>- Prende danno dall'oscurità<br></td>
-    <td class="tg-c3ow"><br><br>* Giorno: Forza II* Notte: Sfortuna III<br></td>
+    <td class="tg-c3ow">- Resistenza ai danni: +1<br>- Prende danno dall'oscurità<br></td>
+    <td class="tg-c3ow">* Giorno: Forza II* Notte: Sfortuna III<br></td>
   </tr>
   <tr>
     <td class="tg-c3ow">Orco (orc)</td>
@@ -24,7 +24,7 @@ Nel realms ogniuno può scegliere di appartenere ad una razza, ciascuna delle qu
   </tr>
   <tr>
     <td class="tg-c3ow"><br>Elfo (elf)</td>
-    <td class="tg-c3ow"><br>* Velocità: +2<br>* Rigenerazione: +2<br></td>
+    <td class="tg-c3ow">* Velocità: +2<br>* Rigenerazione: +2<br></td>
     <td class="tg-c3ow">* Sempre: Rigenerazione II<br>* Giorno: Fortuna II<br>* Notte: Visione Notturna<br></td>
   </tr>
   <tr>
